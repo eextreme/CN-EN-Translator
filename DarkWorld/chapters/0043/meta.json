@@ -1,0 +1,27 @@
+{
+  "title": "0283",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "苏蓉",
+      "suggested_en": "Su Rong",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 11",
+      "paragraph": 10,
+      "entry_id": "dd1db89423c5",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "李莞然",
+      "suggested_en": "Li Wanran",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 41",
+      "paragraph": 40,
+      "entry_id": "9ca811943985",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261120-151111-115"
+}

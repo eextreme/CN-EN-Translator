@@ -1,0 +1,17 @@
+{
+  "title": "0276",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "苏蓉",
+      "suggested_en": "Su Rong",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 17",
+      "paragraph": 16,
+      "entry_id": "dd1db89423c5",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261120-152122-668"
+}

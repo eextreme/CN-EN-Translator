@@ -1,0 +1,47 @@
+{
+  "title": "0273",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "联邦",
+      "suggested_en": "Federation",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 35",
+      "paragraph": 34,
+      "entry_id": "e71bc553d563",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "空间漩涡",
+      "suggested_en": "spatial vortex",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 39",
+      "paragraph": 38,
+      "entry_id": "fca2ae7ae99f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "同步",
+      "suggested_en": "synchronization",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 57",
+      "paragraph": 56,
+      "entry_id": "dd1672b96fac",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "隗辛",
+      "suggested_en": "Kui Xin",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 59",
+      "paragraph": 58,
+      "entry_id": "0d6b6d8b444e",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261120-152102-493"
+}

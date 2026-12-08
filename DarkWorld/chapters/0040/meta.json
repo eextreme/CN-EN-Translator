@@ -1,0 +1,37 @@
+{
+  "title": "0280",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "何康时",
+      "suggested_en": "He Kangshi",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 4",
+      "paragraph": 3,
+      "entry_id": "c053a92e5ce8",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "阿布拉·波波夫",
+      "suggested_en": "Abra Popov",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 16",
+      "paragraph": 15,
+      "entry_id": "69872343d786",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "隗辛",
+      "suggested_en": "Kui Xin",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 61",
+      "paragraph": 60,
+      "entry_id": "0d6b6d8b444e",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261120-152153-466"
+}

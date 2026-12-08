@@ -1,0 +1,27 @@
+{
+  "title": "0274",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "隗辛",
+      "suggested_en": "Kui Xin",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 3",
+      "paragraph": 2,
+      "entry_id": "0d6b6d8b444e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "安保员",
+      "suggested_en": "security officers",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 83",
+      "paragraph": 82,
+      "entry_id": "7b83f960ff3c",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261120-152108-210"
+}

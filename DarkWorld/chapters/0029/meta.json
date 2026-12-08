@@ -1,0 +1,87 @@
+{
+  "title": "0269",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "安保员",
+      "suggested_en": "security officers",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 50",
+      "paragraph": 49,
+      "entry_id": "7b83f960ff3c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "超凡能力",
+      "suggested_en": "supernatural abilities",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 55",
+      "paragraph": 54,
+      "entry_id": "23ff4d47988d",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "超凡能力",
+      "suggested_en": "supernatural abilities",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 59",
+      "paragraph": 58,
+      "entry_id": "23ff4d47988d",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "联邦",
+      "suggested_en": "Federation",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 63",
+      "paragraph": 62,
+      "entry_id": "e71bc553d563",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "联邦",
+      "suggested_en": "Federation",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 65",
+      "paragraph": 64,
+      "entry_id": "e71bc553d563",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "安保员",
+      "suggested_en": "security officers",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 68",
+      "paragraph": 67,
+      "entry_id": "7b83f960ff3c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "苏蓉",
+      "suggested_en": "Su Rong",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 79",
+      "paragraph": 78,
+      "entry_id": "dd1db89423c5",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "安保员",
+      "suggested_en": "security officers",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 111",
+      "paragraph": 110,
+      "entry_id": "7b83f960ff3c",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261120-113756-924"
+}

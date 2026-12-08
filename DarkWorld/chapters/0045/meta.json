@@ -1,0 +1,127 @@
+{
+  "title": "",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "uncertain",
+      "zh": "幸运",
+      "suggested_en": "Luck",
+      "category": "technique",
+      "reason": "The name of Lucky Goose's passive supernatural ability.",
+      "paragraph": 3,
+      "entry_id": "",
+      "alternative_en": "Xingyun"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "机库",
+      "suggested_en": "Hangar",
+      "category": "place",
+      "reason": "The AI's physical server facility. I followed the story summary's \"Eve's Hangar\". Note that 机房 in paragraph 38 is a casual word for it, which I rendered as \"server room\".",
+      "paragraph": 32,
+      "entry_id": "",
+      "alternative_en": "Jiku"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "多玛市",
+      "suggested_en": "Duoma City",
+      "category": "place",
+      "reason": "New place: the Federation city with a Dark Realm, on another continent.",
+      "paragraph": 24,
+      "entry_id": "",
+      "alternative_en": "Doma City"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "荒芜区",
+      "suggested_en": "Huangwu Zone",
+      "category": "place",
+      "reason": "A Second World region that roughly matches Africa. It may already have a translation from an earlier chapter.",
+      "paragraph": 29,
+      "entry_id": "",
+      "alternative_en": "Barren Zone"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "联邦网络信息安全部",
+      "suggested_en": "Federation Network Information Security Department",
+      "category": "organization",
+      "reason": "Lucky Goose's workplace. The summary shortened it to \"Network Security Department\".",
+      "paragraph": 31,
+      "entry_id": "",
+      "alternative_en": "Federation Network Security Department"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "治安反恐部",
+      "suggested_en": "Public Security and Counterterrorism Department",
+      "category": "organization",
+      "reason": "A Federation department managed by Adam.",
+      "paragraph": 32,
+      "entry_id": "",
+      "alternative_en": "Zhi'an Fankong Department"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "军防部",
+      "suggested_en": "Military Defense Department",
+      "category": "organization",
+      "reason": "A Federation department managed by Adam.",
+      "paragraph": 32,
+      "entry_id": "",
+      "alternative_en": "Junfang Department"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "人口资源管理部",
+      "suggested_en": "Population Resource Management Department",
+      "category": "organization",
+      "reason": "A Federation department managed by Eve.",
+      "paragraph": 32,
+      "entry_id": "",
+      "alternative_en": "Renkou Ziyuan Department"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "精神融合论",
+      "suggested_en": "mental fusion theory",
+      "category": "concept",
+      "reason": "The forum theory about players' two mental bodies fusing.",
+      "paragraph": 15,
+      "entry_id": "",
+      "alternative_en": "spirit fusion theory"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "精神体",
+      "suggested_en": "mental body",
+      "category": "concept",
+      "reason": "A player's consciousness in each world.",
+      "paragraph": 11,
+      "entry_id": "",
+      "alternative_en": "spirit body"
+    },
+    {
+      "kind": "missing",
+      "zh": "超凡能力",
+      "suggested_en": "supernatural abilities",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 4",
+      "paragraph": 3,
+      "entry_id": "23ff4d47988d",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "回归",
+      "suggested_en": "the Return",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 10",
+      "paragraph": 9,
+      "entry_id": "ce7fa447675e",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261127-212412-231"
+}

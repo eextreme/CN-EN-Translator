@@ -1,0 +1,57 @@
+{
+  "title": "0279",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "uncertain",
+      "zh": "15万公里",
+      "suggested_en": "150,000 square kilometres",
+      "category": "other",
+      "reason": "The source says 'kilometres', which looks like a typo for square kilometres (it's being compared to the 100,000 km² zone). I translated it as square kilometres.",
+      "paragraph": 43,
+      "entry_id": "",
+      "alternative_en": "150,000 kilometres"
+    },
+    {
+      "kind": "missing",
+      "zh": "安保员",
+      "suggested_en": "security officers",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 26",
+      "paragraph": 25,
+      "entry_id": "7b83f960ff3c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "浮岗市核电站",
+      "suggested_en": "Floating Port City Nuclear Power Plant",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 58",
+      "paragraph": 57,
+      "entry_id": "a6578c29d93d",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "何康时",
+      "suggested_en": "He Kangshi",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 65",
+      "paragraph": 64,
+      "entry_id": "c053a92e5ce8",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "代行者",
+      "suggested_en": "Proxies",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 68",
+      "paragraph": 67,
+      "entry_id": "bfa8e2103ba0",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261120-152147-702"
+}

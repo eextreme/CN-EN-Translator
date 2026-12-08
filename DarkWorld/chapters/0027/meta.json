@@ -1,0 +1,27 @@
+{
+  "title": "0267",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "隗辛",
+      "suggested_en": "Kui Xin",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 8",
+      "paragraph": 7,
+      "entry_id": "0d6b6d8b444e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "琥珀",
+      "suggested_en": "Amber",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 29",
+      "paragraph": 28,
+      "entry_id": "4c8b128a9667",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261120-105737-265"
+}

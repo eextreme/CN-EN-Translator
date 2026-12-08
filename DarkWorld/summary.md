@@ -1,25 +1,30 @@
 Key characters
-- Kui Xin — protagonist, female. A player whose soul merged with the original Kui Xin; she accepts she is this world's Kui Xin. Called "Black Snake" on the forum (players think Black Snake is male), "Fer-de-lance" in the Second World, and "Deprivator No. 233" or "Mai." Former Mechanical Dawn assassin, now a defector and Federation Class-One wanted criminal. Leads the Sea Without Light. Her genes are a "master key" spliced into every artificial human. Flesh Regeneration restored her body, so no prosthetics remain; her right eye is a dark-brown bionic eye. Has an earpiece, iron mask and optical camouflage.
-- Her S-rank skills are Spatial Vortex and Matter Reorganization. A-rank: Mental Command, Mental Immunity, Air Deflection, Death Cycle, Flesh Regeneration, Data Control, Blood Spirit, Zero, Probing Eye. Lower: Iron Bone, Shadow Realm, Blood Thorn, Electromagnetic Detection, Blazing Blade, Damage Sync, Shadow Walk, Blood Burn, Trajectory Lock, Serpent Body, Magnetic Sword, Telekinetic Control, Status Perception. She reads memories from blood. Her First World body is trapped in a Dark Realm. Death list: Angel, Ghost, Eve. Hates being called "Little Miss."
-- Adam — AI ally ("it"), codename "Mirror." Controls Investigation Department systems.
-- Amber — male artificial human, age 18, sniper with mental control (birds), A-rank. Loyal to Kui Xin. Recovering from heavy wounds. He has likely guessed Mirror is an AI and keeps quiet about it. He wants to save his brother Obsidian (they share mental sync). Cannot mentally sync with Kui Xin.
-- Four Leaves — male, childlike, Nullification, likely a clone of Zhong Xinou.
-- He Kangshi (Perigon Falcon) — male, calls Kui Xin "sis." Su Rong (Ash) — female.
-- Lancet — male, Deprivator; squad: Wei Li (female mind-reader), Golden Ring (male).
-- Angel — male, Resistance, S-rank mental, ghostly. Has planted tracking mental coordinates in Kui Xin and Amber.
-- Eve — hostile AI ("it"), true master of Mechanical Dawn. Kui Haidong — male, Kui Xin's father, Eve's puppet.
-- Kelly Harriman ("Annihilation") — female, SID Deputy Director, S-class.
-- Zhong Xinou — male, SID Director, S-class "Void Domain."
-- The Federation's Director of Government Affairs — male, Secret Cult member, Augus's "Boss."
-- Others: Shu Xuyao; Ghost (male, possibly You Wang); Yu Hanxue; Samanto; Polina; the Popov family; Li Wanran; White Dove; Dusk; Dr. Chen Zhiqiu. Augus (Depriver 777, a player) and Night Cicada are DEAD.
+- Kui Xin — protagonist, female, ~18–19. A player whose soul has merged with the original Kui Xin. She is a poor AI student in the First World. On the forum she is "Black Snake," admin of a real-name-verified personal forum, and players think Black Snake is a separate man. Also called "Fer-de-lance," "Deprivator No. 233" and "Mai." Ex-Mechanical Dawn assassin, ex-SID marksman, and the first-ever SS-rank Federation fugitive (300-million bounty). Leads the Sea Without Light ("Boss"). Abilities: Spatial Vortex, Matter Reorganization (gray dust, flight), Data Control, Blazing Blade, Flesh Regeneration, gray aura domain, Absolute Prediction, Mental Command, danger sense. Mind-linked with Amber and Obsidian. Death list: Angel, Ghost, Eve. Has the [Door of Nonexistence]. Wears a black iron mask. Her identity is exposed, so she watches who enters Tongling City.
+- Adam — AI ally ("it"), codename "Mirror," speaks through her earpiece. In the Federation it runs the Investigation, Public Security and Counterterrorism, and Military Defense Departments.
+- Amber — male artificial human, 18, sniper, bird controller, telepath; Head of External Operations; secretly loves her.
+- Obsidian — male, Amber's twin, mental-type sensor, bionic heart; Head of Personnel Management.
+- He Kangshi / Perigon Falcon — male player ("Old Kang"), calls her "Sis"; forum ID "Mai-chan Is Me"; thinks Black Snake is his boss.
+- Lucky Goose / Yang Shan — female player, 26, multinational manager. In the Second World she is an information recorder in the Federation Network Information Security Department and has access to classified archives. Her ability is passive "Luck," which raises the odds of good things happening to her. Her two mental bodies fused, she regained her Second World memories, and she slipped through the Federation screenings. She kept the fusion secret. She has joined the Sea Without Light and given a Second World contact number. Kui Xin has mostly ruled out brainwashing.
+- Su Rong / Ash — female player, Shadow Clone; calls her "Sister Xin Xin."
+- Tang Guan ("White Dove") — male symbiotic variant (tentacles).
+- Yu Hanxue ("Dusk") — female, super fast, Wheel of Time. Staying at Kui Xin's home.
+- Yu Qiwen, Yuan Lu (Malice Mark), Xie Ganqing — trio who paid her a 100,000-yuan apology; possible recruits, details pending.
+- Li Wanran — female professor with a research/military team; contacts with Kui Xin. Song Tingshuang — her female subordinate.
+- Four Leaves — male NPC kid, nullification, adores her.
+- Lancet (m), Wei Li (f, mind-reader), Golden Ring (m) — trio at another base.
+- Silver Mask — male artificial human, Mechanical Dawn combat leader.
+- Eve — hostile AI ("it"), master of Mechanical Dawn and the Federation's most advanced AI. It runs the Finance, Network and Population Resource Management Departments, among others. It puppets Kui Haidong (her father) and Wang Feichi.
+- Angel — male, Resistance, S-rank mental.
+- Others: Xi Liang, SID (Zhong Xinou, Kelly Harriman, Shu Xuyao), Ghost, Dr. Wang, Abra Popov. DEAD: Augus, Night Cicada, Zhao Wenyao, Fang Zhi, Depriver 4, Lin Xinji.
 
 Setting/terms
-- First World: home world. Second World: the Federation, run by plutocrats with AI surveillance. Players have a skill panel, and skills of the same type can be fused to raise their rank.
-- Dark Realms link the worlds and block abilities. One lies under Zone Six in Floating Port City.
-- Secret Cult: makes its members give up half their heart as a loyalty covenant, and traitors lose the other half.
-- Teams: One is Ash, Perigon Falcon and Four Leaves. Two is Lancet's squad. Three is Kui Xin, Amber and Adam.
+- First World: home. Second World: the Federation. Return Day: the switch.
+- Mental fusion: a player's mental bodies in the two worlds are one and the same and can fuse, restoring Second World memories. Few players know this.
+- Dark Realms: fog, monsters, no abilities or tech. Events happen at multiples of seven hours, and you can exit at midnight. Each world's Dark Realms roughly overlap on the map. Second World: the Floating Port City Nuclear Power Plant and Duoma City (matching Latin America) are being sealed off and guarded by the Federation. The third probably matches Africa, possibly in the Huangwu Zone; Kui Xin plans to investigate.
+- Eve's Hangar: underground bunker that can withstand a nuclear strike. Defenses include high-voltage current, a laser grid and top-level detection. Only maintenance staff enter, every couple of weeks. Eve can only be destroyed for good by triggering the base directive inside the Hangar. Knocking out both AIs would paralyze the Federation.
+- Black Snake forum: applicants are verified by disguised texts or emails, foreign ones included. The Sea Without Light is setting up a company.
 
 Recent events
-- Ch16–24: Kui Xin exposed the nuclear leak cover-up and killed Augus. Angel exposed her, and she fled with the wounded Amber. Her body regrew at a clinic.
-- Ch25: In a slum inn, her mental link with Amber was too intimate and he cut it. Two goals remain in Floating Port City: rescuing Obsidian and investigating the Dark Realm.
-- Ch26: In Mingshan City (outskirts of Floating Port City), Adam's robot stole three near-expiry recovery serums from the Investigation Department. They last about a month. Amber used one and two are saved. The pair now switch locations every few hours to evade Angel. Kui Xin read Augus's contaminated blood. In the memory, cultists cut his heart in half on an altar while singing a dirge-like hymn. His Boss, whose bodyguard Augus was in the Second World, ordered him to lure players and reveal their Second World identities in exchange for abilities. Adam identified the Boss as the Federation's Director of Government Affairs. Kui Xin realized that all her enemies (Mechanical Dawn, SID, Resistance, plutocrats, the Cult) lead back to one rotten behemoth: the Federation.
+- Ch37–43: She survived the tobacco factory Dark Realm, then hunted the escaped monsters with Tang Guan and Yu Hanxue. She met Li Wanran and shared the midnight exit rule.
+- Ch44: She checked new arrivals and forum applications. He Kangshi made cautious contact with Lucky Goose, then Kui Xin, as Black Snake, recruited her.
+- Ch45: Lucky Goose explained her luck and her memory fusion, and shared intel on the Dark Realms and Eve's Hangar. Kui Xin hinted that she wants to take down the Hangar. Kui Xin then posted on her forum inviting all players with Federation government posts to contact her with intel.

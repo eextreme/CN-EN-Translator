@@ -1,0 +1,137 @@
+{
+  "title": "0270",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "习凉",
+      "suggested_en": "Xi Liang",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 17",
+      "paragraph": 16,
+      "entry_id": "0e2611d7a260",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "安保员",
+      "suggested_en": "security officers",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 19",
+      "paragraph": 18,
+      "entry_id": "7b83f960ff3c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "习凉",
+      "suggested_en": "Xi Liang",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 32",
+      "paragraph": 31,
+      "entry_id": "0e2611d7a260",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "习凉",
+      "suggested_en": "Xi Liang",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 35",
+      "paragraph": 34,
+      "entry_id": "0e2611d7a260",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "隗辛",
+      "suggested_en": "Kui Xin",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 42",
+      "paragraph": 41,
+      "entry_id": "0d6b6d8b444e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "安保员",
+      "suggested_en": "security officers",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 47",
+      "paragraph": 46,
+      "entry_id": "7b83f960ff3c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "安保员",
+      "suggested_en": "security officers",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 51",
+      "paragraph": 50,
+      "entry_id": "7b83f960ff3c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "安保员",
+      "suggested_en": "security officers",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 55",
+      "paragraph": 54,
+      "entry_id": "7b83f960ff3c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "习凉",
+      "suggested_en": "Xi Liang",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 57",
+      "paragraph": 56,
+      "entry_id": "0e2611d7a260",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "安保员",
+      "suggested_en": "security officers",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 57",
+      "paragraph": 56,
+      "entry_id": "7b83f960ff3c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "浮岗市",
+      "suggested_en": "Floating Port City",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 66",
+      "paragraph": 65,
+      "entry_id": "6d9c2de7551a",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "安保员",
+      "suggested_en": "security officers",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 73",
+      "paragraph": 72,
+      "entry_id": "7b83f960ff3c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "李莞然",
+      "suggested_en": "Li Wanran",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 94",
+      "paragraph": 93,
+      "entry_id": "9ca811943985",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261127-214653-644"
+}

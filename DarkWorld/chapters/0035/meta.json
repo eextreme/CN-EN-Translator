@@ -1,0 +1,57 @@
+{
+  "title": "0275",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "反抗军",
+      "suggested_en": "the Resistance",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 57",
+      "paragraph": 56,
+      "entry_id": "db0d38b1c137",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "隗辛",
+      "suggested_en": "Kui Xin",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 61",
+      "paragraph": 60,
+      "entry_id": "0d6b6d8b444e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "隗辛",
+      "suggested_en": "Kui Xin",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 75",
+      "paragraph": 74,
+      "entry_id": "0d6b6d8b444e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "隗辛",
+      "suggested_en": "Kui Xin",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 77",
+      "paragraph": 76,
+      "entry_id": "0d6b6d8b444e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "黑曜",
+      "suggested_en": "Obsidian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 88",
+      "paragraph": 87,
+      "entry_id": "a0d9e3c7645e",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261120-152115-329"
+}

@@ -1,0 +1,27 @@
+{
+  "title": "0272",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "黑曜",
+      "suggested_en": "Obsidian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 51",
+      "paragraph": 50,
+      "entry_id": "a0d9e3c7645e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "黑曜",
+      "suggested_en": "Obsidian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 71",
+      "paragraph": 70,
+      "entry_id": "a0d9e3c7645e",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261120-142800-516"
+}

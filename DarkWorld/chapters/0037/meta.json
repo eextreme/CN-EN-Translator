@@ -1,0 +1,67 @@
+{
+  "title": "0277",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "于寒雪",
+      "suggested_en": "Yu Hanxue",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 104",
+      "paragraph": 103,
+      "entry_id": "ace841f70562",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "隗辛",
+      "suggested_en": "Kui Xin",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 117",
+      "paragraph": 116,
+      "entry_id": "0d6b6d8b444e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "何康时",
+      "suggested_en": "He Kangshi",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 126",
+      "paragraph": 125,
+      "entry_id": "c053a92e5ce8",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "何康时",
+      "suggested_en": "He Kangshi",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 127",
+      "paragraph": 126,
+      "entry_id": "c053a92e5ce8",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "何康时",
+      "suggested_en": "He Kangshi",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 131",
+      "paragraph": 130,
+      "entry_id": "c053a92e5ce8",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "超凡能力",
+      "suggested_en": "supernatural abilities",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 145",
+      "paragraph": 144,
+      "entry_id": "23ff4d47988d",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261120-152129-022"
+}
