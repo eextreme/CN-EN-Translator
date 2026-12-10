@@ -1,0 +1,117 @@
+{
+  "title": "180",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 3",
+      "paragraph": 2,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 16",
+      "paragraph": 15,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "칼 레이만",
+      "suggested_en": "Carl Rayman",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 23",
+      "paragraph": 22,
+      "entry_id": "4357162e5ee0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 23",
+      "paragraph": 22,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 65",
+      "paragraph": 64,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 75",
+      "paragraph": 74,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마나",
+      "suggested_en": "mana",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 81",
+      "paragraph": 80,
+      "entry_id": "dd0ffb02de89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "라한",
+      "suggested_en": "Rahan",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 191",
+      "paragraph": 190,
+      "entry_id": "b94bde99540b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 196",
+      "paragraph": 195,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "다나",
+      "suggested_en": "Dana",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 204",
+      "paragraph": 203,
+      "entry_id": "07d273e5f685",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마나",
+      "suggested_en": "mana",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 264",
+      "paragraph": 263,
+      "entry_id": "dd0ffb02de89",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-112001-617"
+}

@@ -1,0 +1,207 @@
+{
+  "title": "179",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "솔리온 왕국",
+      "suggested_en": "Kingdom of Solion",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 10",
+      "paragraph": 9,
+      "entry_id": "b2ab9038597a",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마나",
+      "suggested_en": "mana",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 20",
+      "paragraph": 19,
+      "entry_id": "dd0ffb02de89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 37",
+      "paragraph": 36,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 42",
+      "paragraph": 41,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 49",
+      "paragraph": 48,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 54",
+      "paragraph": 53,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 56",
+      "paragraph": 55,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 59",
+      "paragraph": 58,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "다나",
+      "suggested_en": "Dana",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 93",
+      "paragraph": 92,
+      "entry_id": "07d273e5f685",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "칼 레이만",
+      "suggested_en": "Carl Rayman",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 124",
+      "paragraph": 123,
+      "entry_id": "4357162e5ee0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "칼 레이만",
+      "suggested_en": "Carl Rayman",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 125",
+      "paragraph": 124,
+      "entry_id": "4357162e5ee0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "칼 레이만",
+      "suggested_en": "Carl Rayman",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 128",
+      "paragraph": 127,
+      "entry_id": "4357162e5ee0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 137",
+      "paragraph": 136,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "자인",
+      "suggested_en": "Zain",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 139",
+      "paragraph": 138,
+      "entry_id": "7c4edcd1672f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 143",
+      "paragraph": 142,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 189",
+      "paragraph": 188,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마나",
+      "suggested_en": "mana",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 193",
+      "paragraph": 192,
+      "entry_id": "dd0ffb02de89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 200",
+      "paragraph": 199,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 203",
+      "paragraph": 202,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 234",
+      "paragraph": 233,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-015641-037"
+}

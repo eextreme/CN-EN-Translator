@@ -1,0 +1,307 @@
+{
+  "title": "",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "uncertain",
+      "zh": "요정어",
+      "suggested_en": "Fairy",
+      "category": "concept",
+      "reason": "language of the Fairy race; rendered to match the glossary term 요정 = Fairy",
+      "paragraph": 236,
+      "entry_id": "",
+      "alternative_en": "Fairy language"
+    },
+    {
+      "kind": "missing",
+      "zh": "상태",
+      "suggested_en": "Status",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 10",
+      "paragraph": 9,
+      "entry_id": "0b95e4a0297f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 40",
+      "paragraph": 39,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "상태",
+      "suggested_en": "Status",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 48",
+      "paragraph": 47,
+      "entry_id": "0b95e4a0297f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마나",
+      "suggested_en": "mana",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 72",
+      "paragraph": 71,
+      "entry_id": "dd0ffb02de89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 80",
+      "paragraph": 79,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 90",
+      "paragraph": 89,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "상태",
+      "suggested_en": "Status",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 99",
+      "paragraph": 98,
+      "entry_id": "0b95e4a0297f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "상태",
+      "suggested_en": "Status",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 106",
+      "paragraph": 105,
+      "entry_id": "0b95e4a0297f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 108",
+      "paragraph": 107,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 109",
+      "paragraph": 108,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 113",
+      "paragraph": 112,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 115",
+      "paragraph": 114,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 120",
+      "paragraph": 119,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 125",
+      "paragraph": 124,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 126",
+      "paragraph": 125,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 133",
+      "paragraph": 132,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 139",
+      "paragraph": 138,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 143",
+      "paragraph": 142,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 152",
+      "paragraph": 151,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 155",
+      "paragraph": 154,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 156",
+      "paragraph": 155,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 156",
+      "paragraph": 155,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 160",
+      "paragraph": 159,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 166",
+      "paragraph": 165,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 172",
+      "paragraph": 171,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 180",
+      "paragraph": 179,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 190",
+      "paragraph": 189,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 213",
+      "paragraph": 212,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "거대화",
+      "suggested_en": "Gigantification",
+      "category": "technique",
+      "reason": "Glossary term not found in paragraph 235",
+      "paragraph": 234,
+      "entry_id": "10f1f034d34d",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261208-114740-312"
+}

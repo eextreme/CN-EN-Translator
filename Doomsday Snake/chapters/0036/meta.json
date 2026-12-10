@@ -1,0 +1,157 @@
+{
+  "title": "188",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 2",
+      "paragraph": 1,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "엘프",
+      "suggested_en": "elf",
+      "category": "creature",
+      "reason": "Glossary term not found in paragraph 8",
+      "paragraph": 7,
+      "entry_id": "167ea7856a06",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마나",
+      "suggested_en": "mana",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 31",
+      "paragraph": 30,
+      "entry_id": "dd0ffb02de89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 49",
+      "paragraph": 48,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "동물원",
+      "suggested_en": "the Zoo",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 55",
+      "paragraph": 54,
+      "entry_id": "00f8b8d9dae9",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "동물원",
+      "suggested_en": "the Zoo",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 58",
+      "paragraph": 57,
+      "entry_id": "00f8b8d9dae9",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "동물원",
+      "suggested_en": "the Zoo",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 64",
+      "paragraph": 63,
+      "entry_id": "00f8b8d9dae9",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 72",
+      "paragraph": 71,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "사육복",
+      "suggested_en": "keeper's uniforms",
+      "category": "item",
+      "reason": "Glossary term not found in paragraph 121",
+      "paragraph": 120,
+      "entry_id": "54a0e475b3c2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "동물원",
+      "suggested_en": "the Zoo",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 125",
+      "paragraph": 124,
+      "entry_id": "00f8b8d9dae9",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 129",
+      "paragraph": 128,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 133",
+      "paragraph": 132,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 134",
+      "paragraph": 133,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 174",
+      "paragraph": 173,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 230",
+      "paragraph": 229,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-132621-138"
+}

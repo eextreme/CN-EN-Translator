@@ -1,0 +1,407 @@
+{
+  "title": "164",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 8",
+      "paragraph": 7,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 49",
+      "paragraph": 48,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 57",
+      "paragraph": 56,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "솔리온 왕국",
+      "suggested_en": "Kingdom of Solion",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 62",
+      "paragraph": 61,
+      "entry_id": "b2ab9038597a",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 65",
+      "paragraph": 64,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 67",
+      "paragraph": 66,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 69",
+      "paragraph": 68,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 72",
+      "paragraph": 71,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 76",
+      "paragraph": 75,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "자인",
+      "suggested_en": "Zain",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 81",
+      "paragraph": 80,
+      "entry_id": "7c4edcd1672f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 81",
+      "paragraph": 80,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 82",
+      "paragraph": 81,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 85",
+      "paragraph": 84,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 91",
+      "paragraph": 90,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 94",
+      "paragraph": 93,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 98",
+      "paragraph": 97,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 100",
+      "paragraph": 99,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 109",
+      "paragraph": 108,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 110",
+      "paragraph": 109,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 116",
+      "paragraph": 115,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 120",
+      "paragraph": 119,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 129",
+      "paragraph": 128,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 131",
+      "paragraph": 130,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 135",
+      "paragraph": 134,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 137",
+      "paragraph": 136,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 141",
+      "paragraph": 140,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 143",
+      "paragraph": 142,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 151",
+      "paragraph": 150,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 156",
+      "paragraph": 155,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 165",
+      "paragraph": 164,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 169",
+      "paragraph": 168,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴리",
+      "suggested_en": "Lily",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 174",
+      "paragraph": 173,
+      "entry_id": "3c3f16ad3d45",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴리",
+      "suggested_en": "Lily",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 176",
+      "paragraph": 175,
+      "entry_id": "3c3f16ad3d45",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 177",
+      "paragraph": 176,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 178",
+      "paragraph": 177,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 186",
+      "paragraph": 185,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴리",
+      "suggested_en": "Lily",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 189",
+      "paragraph": 188,
+      "entry_id": "3c3f16ad3d45",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 197",
+      "paragraph": 196,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 202",
+      "paragraph": 201,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 221",
+      "paragraph": 220,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261208-171131-272"
+}

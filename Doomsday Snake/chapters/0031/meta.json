@@ -1,0 +1,187 @@
+{
+  "title": "183",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "상태",
+      "suggested_en": "Status",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 2",
+      "paragraph": 1,
+      "entry_id": "0b95e4a0297f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "이실",
+      "suggested_en": "Isil",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 25",
+      "paragraph": 24,
+      "entry_id": "dac7a4645d52",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "이실",
+      "suggested_en": "Isil",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 30",
+      "paragraph": 29,
+      "entry_id": "dac7a4645d52",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "후작",
+      "suggested_en": "Marquis",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 57",
+      "paragraph": 56,
+      "entry_id": "7d6a50adb7ee",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "이실",
+      "suggested_en": "Isil",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 69",
+      "paragraph": 68,
+      "entry_id": "dac7a4645d52",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "후작",
+      "suggested_en": "Marquis",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 84",
+      "paragraph": 83,
+      "entry_id": "7d6a50adb7ee",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "후작",
+      "suggested_en": "Marquis",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 85",
+      "paragraph": 84,
+      "entry_id": "7d6a50adb7ee",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "솔리온 왕국",
+      "suggested_en": "Kingdom of Solion",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 100",
+      "paragraph": 99,
+      "entry_id": "b2ab9038597a",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "수도",
+      "suggested_en": "Imperial Capital",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 102",
+      "paragraph": 101,
+      "entry_id": "7d62ff3b0f89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "솔리온 왕국",
+      "suggested_en": "Kingdom of Solion",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 103",
+      "paragraph": 102,
+      "entry_id": "b2ab9038597a",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "동문",
+      "suggested_en": "from the same school / schoolmates",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 105",
+      "paragraph": 104,
+      "entry_id": "80407cecf124",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "자인",
+      "suggested_en": "Zain",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 136",
+      "paragraph": 135,
+      "entry_id": "7c4edcd1672f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마나",
+      "suggested_en": "mana",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 140",
+      "paragraph": 139,
+      "entry_id": "dd0ffb02de89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "칼 레이만",
+      "suggested_en": "Carl Rayman",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 183",
+      "paragraph": 182,
+      "entry_id": "4357162e5ee0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "칼 레이만",
+      "suggested_en": "Carl Rayman",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 188",
+      "paragraph": 187,
+      "entry_id": "4357162e5ee0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "상태",
+      "suggested_en": "Status",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 201",
+      "paragraph": 200,
+      "entry_id": "0b95e4a0297f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 237",
+      "paragraph": 236,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "칼 레이만",
+      "suggested_en": "Carl Rayman",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 237",
+      "paragraph": 236,
+      "entry_id": "4357162e5ee0",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-120429-572"
+}

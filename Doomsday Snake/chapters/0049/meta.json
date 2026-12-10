@@ -1,0 +1,157 @@
+{
+  "title": "201",
+  "source": "",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found anywhere in the translation",
+      "paragraph": null,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found anywhere in the translation",
+      "paragraph": null,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마성",
+      "suggested_en": "demonic essence",
+      "category": "concept",
+      "reason": "Glossary term not found anywhere in the translation",
+      "paragraph": null,
+      "entry_id": "b25f32287bd0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라 여사",
+      "suggested_en": "Madam Gorilla",
+      "category": "character",
+      "reason": "Glossary term not found anywhere in the translation",
+      "paragraph": null,
+      "entry_id": "fdad693f7d39",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "의수",
+      "suggested_en": "Prosthetic Arms",
+      "category": "technique",
+      "reason": "Glossary term not found anywhere in the translation",
+      "paragraph": null,
+      "entry_id": "ca6fb3f05177",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found anywhere in the translation",
+      "paragraph": null,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "동물원의 짐승들",
+      "suggested_en": "Beasts of the Zoo",
+      "category": "organization",
+      "reason": "Glossary term not found anywhere in the translation",
+      "paragraph": null,
+      "entry_id": "bf2c2ef0ce3d",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "검은 밤",
+      "suggested_en": "the Black Night",
+      "category": "organization",
+      "reason": "Glossary term not found anywhere in the translation",
+      "paragraph": null,
+      "entry_id": "1f9afebdbfe0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "참모",
+      "suggested_en": "Advisor",
+      "category": "title",
+      "reason": "Glossary term not found anywhere in the translation",
+      "paragraph": null,
+      "entry_id": "3b9165e59037",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "사조",
+      "suggested_en": "grandmaster",
+      "category": "title",
+      "reason": "Glossary term not found anywhere in the translation",
+      "paragraph": null,
+      "entry_id": "068ae050c64d",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "라인헤르츠",
+      "suggested_en": "Reinhertz",
+      "category": "character",
+      "reason": "Glossary term not found anywhere in the translation",
+      "paragraph": null,
+      "entry_id": "ac495505dbc1",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마석",
+      "suggested_en": "mana stone",
+      "category": "item",
+      "reason": "Glossary term not found anywhere in the translation",
+      "paragraph": null,
+      "entry_id": "25f01dde55f1",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "고릴라 여사",
+      "suggested_en": "Madam Gorilla",
+      "category": "character",
+      "reason": "Glossary term not found anywhere in the translation",
+      "paragraph": null,
+      "entry_id": "3346dbe09c36",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "두근",
+      "suggested_en": "Ba-dump",
+      "category": "other",
+      "reason": "Glossary term not found anywhere in the translation",
+      "paragraph": null,
+      "entry_id": "59e5357f2651",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "부참모",
+      "suggested_en": "Vice Advisor",
+      "category": "title",
+      "reason": "Glossary term not found anywhere in the translation",
+      "paragraph": null,
+      "entry_id": "9b6cfe7d4164",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-162754-349"
+}

@@ -1,0 +1,167 @@
+{
+  "title": "170",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 21",
+      "paragraph": 20,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 31",
+      "paragraph": 30,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 34",
+      "paragraph": 33,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "사안",
+      "suggested_en": "Evil Eye",
+      "category": "technique",
+      "reason": "Glossary term not found in paragraph 47",
+      "paragraph": 46,
+      "entry_id": "36e4c5ef70ec",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 52",
+      "paragraph": 51,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 73",
+      "paragraph": 72,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 74",
+      "paragraph": 73,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 104",
+      "paragraph": 103,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 107",
+      "paragraph": 106,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 109",
+      "paragraph": 108,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 110",
+      "paragraph": 109,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 112",
+      "paragraph": 111,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 159",
+      "paragraph": 158,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 172",
+      "paragraph": 171,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 201",
+      "paragraph": 200,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "칼 레이만",
+      "suggested_en": "Carl Rayman",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 216",
+      "paragraph": 215,
+      "entry_id": "4357162e5ee0",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-001621-634"
+}

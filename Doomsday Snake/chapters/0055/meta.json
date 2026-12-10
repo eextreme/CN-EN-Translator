@@ -1,0 +1,367 @@
+{
+  "title": "207",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "이명",
+      "suggested_en": "Epithets",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 5",
+      "paragraph": 4,
+      "entry_id": "8df10cebe86a",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "형",
+      "suggested_en": "hyung",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 8",
+      "paragraph": 7,
+      "entry_id": "3b31e04ff074",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "수도",
+      "suggested_en": "Imperial Capital",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 9",
+      "paragraph": 8,
+      "entry_id": "7d62ff3b0f89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "수도",
+      "suggested_en": "Imperial Capital",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 10",
+      "paragraph": 9,
+      "entry_id": "7d62ff3b0f89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "형",
+      "suggested_en": "hyung",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 12",
+      "paragraph": 11,
+      "entry_id": "3b31e04ff074",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "카담",
+      "suggested_en": "Kadam",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 12",
+      "paragraph": 11,
+      "entry_id": "e4cf9bfe8f64",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 26",
+      "paragraph": 25,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 27",
+      "paragraph": 26,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "칼 레이만",
+      "suggested_en": "Carl Rayman",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 27",
+      "paragraph": 26,
+      "entry_id": "4357162e5ee0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 33",
+      "paragraph": 32,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "형",
+      "suggested_en": "hyung",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 43",
+      "paragraph": 42,
+      "entry_id": "3b31e04ff074",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "형",
+      "suggested_en": "hyung",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 46",
+      "paragraph": 45,
+      "entry_id": "3b31e04ff074",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 47",
+      "paragraph": 46,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 48",
+      "paragraph": 47,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "형",
+      "suggested_en": "hyung",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 73",
+      "paragraph": 72,
+      "entry_id": "3b31e04ff074",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 75",
+      "paragraph": 74,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 82",
+      "paragraph": 81,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 95",
+      "paragraph": 94,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 96",
+      "paragraph": 95,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 98",
+      "paragraph": 97,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 111",
+      "paragraph": 110,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 113",
+      "paragraph": 112,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "연기",
+      "suggested_en": "Acting",
+      "category": "technique",
+      "reason": "Glossary term not found in paragraph 119",
+      "paragraph": 118,
+      "entry_id": "894f52b05135",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 130",
+      "paragraph": 129,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "수도",
+      "suggested_en": "Imperial Capital",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 135",
+      "paragraph": 134,
+      "entry_id": "7d62ff3b0f89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "수도",
+      "suggested_en": "Imperial Capital",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 140",
+      "paragraph": 139,
+      "entry_id": "7d62ff3b0f89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "상태",
+      "suggested_en": "Status",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 153",
+      "paragraph": 152,
+      "entry_id": "0b95e4a0297f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "상태",
+      "suggested_en": "Status",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 157",
+      "paragraph": 156,
+      "entry_id": "0b95e4a0297f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 173",
+      "paragraph": 172,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 175",
+      "paragraph": 174,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 218",
+      "paragraph": 217,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "형",
+      "suggested_en": "hyung",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 257",
+      "paragraph": 256,
+      "entry_id": "3b31e04ff074",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 258",
+      "paragraph": 257,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "형",
+      "suggested_en": "hyung",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 261",
+      "paragraph": 260,
+      "entry_id": "3b31e04ff074",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 266",
+      "paragraph": 265,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "연기",
+      "suggested_en": "Acting",
+      "category": "technique",
+      "reason": "Glossary term not found in paragraph 273",
+      "paragraph": 272,
+      "entry_id": "894f52b05135",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-164350-545"
+}

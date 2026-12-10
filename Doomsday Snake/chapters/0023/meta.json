@@ -1,0 +1,567 @@
+{
+  "title": "175",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 7",
+      "paragraph": 6,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 12",
+      "paragraph": 11,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마나",
+      "suggested_en": "mana",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 18",
+      "paragraph": 17,
+      "entry_id": "dd0ffb02de89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마탑",
+      "suggested_en": "Magic Tower",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 20",
+      "paragraph": 19,
+      "entry_id": "e7f976fc7b03",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 25",
+      "paragraph": 24,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 32",
+      "paragraph": 31,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 34",
+      "paragraph": 33,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "등위",
+      "suggested_en": "Rank (5th Rank mage)",
+      "category": "cultivation",
+      "reason": "Glossary term not found in paragraph 36",
+      "paragraph": 35,
+      "entry_id": "a793d4deefa4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "등위",
+      "suggested_en": "Rank (5th Rank mage)",
+      "category": "cultivation",
+      "reason": "Glossary term not found in paragraph 37",
+      "paragraph": 36,
+      "entry_id": "a793d4deefa4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 37",
+      "paragraph": 36,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 38",
+      "paragraph": 37,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "등위",
+      "suggested_en": "Rank (5th Rank mage)",
+      "category": "cultivation",
+      "reason": "Glossary term not found in paragraph 38",
+      "paragraph": 37,
+      "entry_id": "a793d4deefa4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 39",
+      "paragraph": 38,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "등위",
+      "suggested_en": "Rank (5th Rank mage)",
+      "category": "cultivation",
+      "reason": "Glossary term not found in paragraph 39",
+      "paragraph": 38,
+      "entry_id": "a793d4deefa4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 41",
+      "paragraph": 40,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 42",
+      "paragraph": 41,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 44",
+      "paragraph": 43,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "등위",
+      "suggested_en": "Rank (5th Rank mage)",
+      "category": "cultivation",
+      "reason": "Glossary term not found in paragraph 45",
+      "paragraph": 44,
+      "entry_id": "a793d4deefa4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 45",
+      "paragraph": 44,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "등위",
+      "suggested_en": "Rank (5th Rank mage)",
+      "category": "cultivation",
+      "reason": "Glossary term not found in paragraph 47",
+      "paragraph": 46,
+      "entry_id": "a793d4deefa4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "등위",
+      "suggested_en": "Rank (5th Rank mage)",
+      "category": "cultivation",
+      "reason": "Glossary term not found in paragraph 48",
+      "paragraph": 47,
+      "entry_id": "a793d4deefa4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "등위",
+      "suggested_en": "Rank (5th Rank mage)",
+      "category": "cultivation",
+      "reason": "Glossary term not found in paragraph 66",
+      "paragraph": 65,
+      "entry_id": "a793d4deefa4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "군터",
+      "suggested_en": "Gunther",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 78",
+      "paragraph": 77,
+      "entry_id": "710f7bd46133",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "칼 레이만",
+      "suggested_en": "Carl Rayman",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 78",
+      "paragraph": 77,
+      "entry_id": "4357162e5ee0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "상태",
+      "suggested_en": "Status",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 78",
+      "paragraph": 77,
+      "entry_id": "0b95e4a0297f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "연기",
+      "suggested_en": "Acting",
+      "category": "technique",
+      "reason": "Glossary term not found in paragraph 79",
+      "paragraph": 78,
+      "entry_id": "894f52b05135",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "등위",
+      "suggested_en": "Rank (5th Rank mage)",
+      "category": "cultivation",
+      "reason": "Glossary term not found in paragraph 85",
+      "paragraph": 84,
+      "entry_id": "a793d4deefa4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마탑",
+      "suggested_en": "Magic Tower",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 86",
+      "paragraph": 85,
+      "entry_id": "e7f976fc7b03",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "등위",
+      "suggested_en": "Rank (5th Rank mage)",
+      "category": "cultivation",
+      "reason": "Glossary term not found in paragraph 102",
+      "paragraph": 101,
+      "entry_id": "a793d4deefa4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 112",
+      "paragraph": 111,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 119",
+      "paragraph": 118,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 120",
+      "paragraph": 119,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "등위",
+      "suggested_en": "Rank (5th Rank mage)",
+      "category": "cultivation",
+      "reason": "Glossary term not found in paragraph 120",
+      "paragraph": 119,
+      "entry_id": "a793d4deefa4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 128",
+      "paragraph": 127,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 130",
+      "paragraph": 129,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 136",
+      "paragraph": 135,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "등위",
+      "suggested_en": "Rank (5th Rank mage)",
+      "category": "cultivation",
+      "reason": "Glossary term not found in paragraph 138",
+      "paragraph": 137,
+      "entry_id": "a793d4deefa4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 153",
+      "paragraph": 152,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 154",
+      "paragraph": 153,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마탑",
+      "suggested_en": "Magic Tower",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 160",
+      "paragraph": 159,
+      "entry_id": "e7f976fc7b03",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마탑",
+      "suggested_en": "Magic Tower",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 171",
+      "paragraph": 170,
+      "entry_id": "e7f976fc7b03",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "연기",
+      "suggested_en": "Acting",
+      "category": "technique",
+      "reason": "Glossary term not found in paragraph 176",
+      "paragraph": 175,
+      "entry_id": "894f52b05135",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 188",
+      "paragraph": 187,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 190",
+      "paragraph": 189,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "등위",
+      "suggested_en": "Rank (5th Rank mage)",
+      "category": "cultivation",
+      "reason": "Glossary term not found in paragraph 197",
+      "paragraph": 196,
+      "entry_id": "a793d4deefa4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 198",
+      "paragraph": 197,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마탑",
+      "suggested_en": "Magic Tower",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 199",
+      "paragraph": 198,
+      "entry_id": "e7f976fc7b03",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 209",
+      "paragraph": 208,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 210",
+      "paragraph": 209,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 212",
+      "paragraph": 211,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 214",
+      "paragraph": 213,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 218",
+      "paragraph": 217,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "등위",
+      "suggested_en": "Rank (5th Rank mage)",
+      "category": "cultivation",
+      "reason": "Glossary term not found in paragraph 224",
+      "paragraph": 223,
+      "entry_id": "a793d4deefa4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "등위",
+      "suggested_en": "Rank (5th Rank mage)",
+      "category": "cultivation",
+      "reason": "Glossary term not found in paragraph 225",
+      "paragraph": 224,
+      "entry_id": "a793d4deefa4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "등위",
+      "suggested_en": "Rank (5th Rank mage)",
+      "category": "cultivation",
+      "reason": "Glossary term not found in paragraph 227",
+      "paragraph": 226,
+      "entry_id": "a793d4deefa4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "등위",
+      "suggested_en": "Rank (5th Rank mage)",
+      "category": "cultivation",
+      "reason": "Glossary term not found in paragraph 229",
+      "paragraph": 228,
+      "entry_id": "a793d4deefa4",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-010901-181"
+}

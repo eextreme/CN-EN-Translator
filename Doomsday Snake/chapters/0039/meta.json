@@ -1,0 +1,147 @@
+{
+  "title": "191",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "다나",
+      "suggested_en": "Dana",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 16",
+      "paragraph": 15,
+      "entry_id": "07d273e5f685",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 24",
+      "paragraph": 23,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "칼 레이만",
+      "suggested_en": "Carl Rayman",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 38",
+      "paragraph": 37,
+      "entry_id": "4357162e5ee0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라 여사",
+      "suggested_en": "Madam Gorilla",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 69",
+      "paragraph": 68,
+      "entry_id": "fdad693f7d39",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 95",
+      "paragraph": 94,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 135",
+      "paragraph": 134,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 137",
+      "paragraph": 136,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "사육복",
+      "suggested_en": "keeper's uniforms",
+      "category": "item",
+      "reason": "Glossary term not found in paragraph 138",
+      "paragraph": 137,
+      "entry_id": "54a0e475b3c2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "사육복",
+      "suggested_en": "keeper's uniforms",
+      "category": "item",
+      "reason": "Glossary term not found in paragraph 139",
+      "paragraph": 138,
+      "entry_id": "54a0e475b3c2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "수도",
+      "suggested_en": "Imperial Capital",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 161",
+      "paragraph": 160,
+      "entry_id": "7d62ff3b0f89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "우르",
+      "suggested_en": "Ur",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 200",
+      "paragraph": 199,
+      "entry_id": "0b3e171758d3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 215",
+      "paragraph": 214,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "장로",
+      "suggested_en": "Elder",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 235",
+      "paragraph": 234,
+      "entry_id": "f5327a73ace6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 252",
+      "paragraph": 251,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-135556-553"
+}

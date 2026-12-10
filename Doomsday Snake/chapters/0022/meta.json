@@ -1,0 +1,797 @@
+{
+  "title": "174",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 1",
+      "paragraph": 0,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 32",
+      "paragraph": 31,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "선생님",
+      "suggested_en": "Teacher",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 33",
+      "paragraph": 32,
+      "entry_id": "14c3681ebba8",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 33",
+      "paragraph": 32,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 54",
+      "paragraph": 53,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "선생님",
+      "suggested_en": "Teacher",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 55",
+      "paragraph": 54,
+      "entry_id": "14c3681ebba8",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "선생님",
+      "suggested_en": "Teacher",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 82",
+      "paragraph": 81,
+      "entry_id": "14c3681ebba8",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 85",
+      "paragraph": 84,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "로일",
+      "suggested_en": "Royl",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 90",
+      "paragraph": 89,
+      "entry_id": "ff60aa926566",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 91",
+      "paragraph": 90,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 91",
+      "paragraph": 90,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "라니아",
+      "suggested_en": "Rania",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 91",
+      "paragraph": 90,
+      "entry_id": "9ec3784e1238",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 94",
+      "paragraph": 93,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "필리 아덴 솔리온",
+      "suggested_en": "Phili",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 96",
+      "paragraph": 95,
+      "entry_id": "a449859be8e0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴리",
+      "suggested_en": "Lily",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 97",
+      "paragraph": 96,
+      "entry_id": "3c3f16ad3d45",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 100",
+      "paragraph": 99,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "라니아",
+      "suggested_en": "Rania",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 102",
+      "paragraph": 101,
+      "entry_id": "9ec3784e1238",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 103",
+      "paragraph": 102,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "로일",
+      "suggested_en": "Royl",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 109",
+      "paragraph": 108,
+      "entry_id": "ff60aa926566",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "라니아",
+      "suggested_en": "Rania",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 112",
+      "paragraph": 111,
+      "entry_id": "9ec3784e1238",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "로일",
+      "suggested_en": "Royl",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 114",
+      "paragraph": 113,
+      "entry_id": "ff60aa926566",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 115",
+      "paragraph": 114,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "로일",
+      "suggested_en": "Royl",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 117",
+      "paragraph": 116,
+      "entry_id": "ff60aa926566",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 117",
+      "paragraph": 116,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 120",
+      "paragraph": 119,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마나",
+      "suggested_en": "mana",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 124",
+      "paragraph": 123,
+      "entry_id": "dd0ffb02de89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 125",
+      "paragraph": 124,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "라니아",
+      "suggested_en": "Rania",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 126",
+      "paragraph": 125,
+      "entry_id": "9ec3784e1238",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "필리 아덴 솔리온",
+      "suggested_en": "Phili",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 126",
+      "paragraph": 125,
+      "entry_id": "a449859be8e0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 126",
+      "paragraph": 125,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "로일",
+      "suggested_en": "Royl",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 126",
+      "paragraph": 125,
+      "entry_id": "ff60aa926566",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "펠레리안",
+      "suggested_en": "Pelerian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 129",
+      "paragraph": 128,
+      "entry_id": "a0792d8a6529",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "펠레리안",
+      "suggested_en": "Pelerian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 131",
+      "paragraph": 130,
+      "entry_id": "a0792d8a6529",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 136",
+      "paragraph": 135,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "펠레리안",
+      "suggested_en": "Pelerian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 141",
+      "paragraph": 140,
+      "entry_id": "a0792d8a6529",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "펠레리안",
+      "suggested_en": "Pelerian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 149",
+      "paragraph": 148,
+      "entry_id": "a0792d8a6529",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 151",
+      "paragraph": 150,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "비행",
+      "suggested_en": "Flight",
+      "category": "technique",
+      "reason": "Glossary term not found in paragraph 153",
+      "paragraph": 152,
+      "entry_id": "e240e59b15d5",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 154",
+      "paragraph": 153,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 155",
+      "paragraph": 154,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "펠레리안",
+      "suggested_en": "Pelerian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 157",
+      "paragraph": 156,
+      "entry_id": "a0792d8a6529",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 161",
+      "paragraph": 160,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 161",
+      "paragraph": 160,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 163",
+      "paragraph": 162,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 163",
+      "paragraph": 162,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 165",
+      "paragraph": 164,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "뱀 경",
+      "suggested_en": "Sir Snake",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 167",
+      "paragraph": 166,
+      "entry_id": "580c57289917",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 168",
+      "paragraph": 167,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "뱀 경",
+      "suggested_en": "Sir Snake",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 169",
+      "paragraph": 168,
+      "entry_id": "580c57289917",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 172",
+      "paragraph": 171,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 173",
+      "paragraph": 172,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 174",
+      "paragraph": 173,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 174",
+      "paragraph": 173,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 175",
+      "paragraph": 174,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 177",
+      "paragraph": 176,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 177",
+      "paragraph": 176,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 179",
+      "paragraph": 178,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 180",
+      "paragraph": 179,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 183",
+      "paragraph": 182,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스승님",
+      "suggested_en": "Master",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 183",
+      "paragraph": 182,
+      "entry_id": "8310ab52a416",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 185",
+      "paragraph": 184,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 187",
+      "paragraph": 186,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 191",
+      "paragraph": 190,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "펠레리안",
+      "suggested_en": "Pelerian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 199",
+      "paragraph": 198,
+      "entry_id": "a0792d8a6529",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "솔리온 임펠",
+      "suggested_en": "Solion Impel",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 200",
+      "paragraph": 199,
+      "entry_id": "864d5ab0406c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "펠레리안",
+      "suggested_en": "Pelerian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 203",
+      "paragraph": 202,
+      "entry_id": "a0792d8a6529",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 204",
+      "paragraph": 203,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 207",
+      "paragraph": 206,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 207",
+      "paragraph": 206,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 211",
+      "paragraph": 210,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 211",
+      "paragraph": 210,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 214",
+      "paragraph": 213,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스승님",
+      "suggested_en": "Master",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 215",
+      "paragraph": 214,
+      "entry_id": "8310ab52a416",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "우르오로스",
+      "suggested_en": "Ur-Oros",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 219",
+      "paragraph": 218,
+      "entry_id": "f73bfb4f78dc",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 226",
+      "paragraph": 225,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 231",
+      "paragraph": 230,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "카스피안",
+      "suggested_en": "Caspian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 234",
+      "paragraph": 233,
+      "entry_id": "069d606411f2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "펠레리안",
+      "suggested_en": "Pelerian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 234",
+      "paragraph": 233,
+      "entry_id": "a0792d8a6529",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "대마도사",
+      "suggested_en": "archmage",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 235",
+      "paragraph": 234,
+      "entry_id": "dce5f3f708e0",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-005659-931"
+}

@@ -1,0 +1,137 @@
+{
+  "title": "168",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 3",
+      "paragraph": 2,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 9",
+      "paragraph": 8,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 25",
+      "paragraph": 24,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 31",
+      "paragraph": 30,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 38",
+      "paragraph": 37,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 72",
+      "paragraph": 71,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 140",
+      "paragraph": 139,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 174",
+      "paragraph": 173,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "솔리온 왕국",
+      "suggested_en": "Kingdom of Solion",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 191",
+      "paragraph": 190,
+      "entry_id": "b2ab9038597a",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "칼 레이만",
+      "suggested_en": "Carl Rayman",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 200",
+      "paragraph": 199,
+      "entry_id": "4357162e5ee0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 202",
+      "paragraph": 201,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 205",
+      "paragraph": 204,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 220",
+      "paragraph": 219,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261208-185206-044"
+}

@@ -1,0 +1,297 @@
+{
+  "title": "190",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "이명",
+      "suggested_en": "Epithets",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 2",
+      "paragraph": 1,
+      "entry_id": "8df10cebe86a",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "동물원",
+      "suggested_en": "the Zoo",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 4",
+      "paragraph": 3,
+      "entry_id": "00f8b8d9dae9",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "동물원",
+      "suggested_en": "the Zoo",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 6",
+      "paragraph": 5,
+      "entry_id": "00f8b8d9dae9",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "동물원",
+      "suggested_en": "the Zoo",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 9",
+      "paragraph": 8,
+      "entry_id": "00f8b8d9dae9",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "동물원",
+      "suggested_en": "the Zoo",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 13",
+      "paragraph": 12,
+      "entry_id": "00f8b8d9dae9",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 31",
+      "paragraph": 30,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "동물원",
+      "suggested_en": "the Zoo",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 33",
+      "paragraph": 32,
+      "entry_id": "00f8b8d9dae9",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "동물원",
+      "suggested_en": "the Zoo",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 34",
+      "paragraph": 33,
+      "entry_id": "00f8b8d9dae9",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "동물원",
+      "suggested_en": "the Zoo",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 35",
+      "paragraph": 34,
+      "entry_id": "00f8b8d9dae9",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "동물원",
+      "suggested_en": "the Zoo",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 36",
+      "paragraph": 35,
+      "entry_id": "00f8b8d9dae9",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라 여사",
+      "suggested_en": "Madam Gorilla",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 38",
+      "paragraph": 37,
+      "entry_id": "fdad693f7d39",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "동물원",
+      "suggested_en": "the Zoo",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 59",
+      "paragraph": 58,
+      "entry_id": "00f8b8d9dae9",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "엘프",
+      "suggested_en": "elf",
+      "category": "creature",
+      "reason": "Glossary term not found in paragraph 81",
+      "paragraph": 80,
+      "entry_id": "167ea7856a06",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "가면",
+      "suggested_en": "Mask",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 82",
+      "paragraph": 81,
+      "entry_id": "1bc204c821dc",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마나",
+      "suggested_en": "mana",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 82",
+      "paragraph": 81,
+      "entry_id": "dd0ffb02de89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마나",
+      "suggested_en": "mana",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 101",
+      "paragraph": 100,
+      "entry_id": "dd0ffb02de89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 128",
+      "paragraph": 127,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 132",
+      "paragraph": 131,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 135",
+      "paragraph": 134,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 142",
+      "paragraph": 141,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 172",
+      "paragraph": 171,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 173",
+      "paragraph": 172,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 198",
+      "paragraph": 197,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 205",
+      "paragraph": 204,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 206",
+      "paragraph": 205,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 213",
+      "paragraph": 212,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 218",
+      "paragraph": 217,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 223",
+      "paragraph": 222,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "가속",
+      "suggested_en": "Acceleration",
+      "category": "technique",
+      "reason": "Glossary term not found in paragraph 224",
+      "paragraph": 223,
+      "entry_id": "43a2f2f64d01",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-134510-858"
+}

@@ -1,0 +1,107 @@
+{
+  "title": "172",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 45",
+      "paragraph": 44,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "우르",
+      "suggested_en": "Ur",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 66",
+      "paragraph": 65,
+      "entry_id": "0b3e171758d3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 123",
+      "paragraph": 122,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "연기",
+      "suggested_en": "Acting",
+      "category": "technique",
+      "reason": "Glossary term not found in paragraph 125",
+      "paragraph": 124,
+      "entry_id": "894f52b05135",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 152",
+      "paragraph": 151,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 163",
+      "paragraph": 162,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마나",
+      "suggested_en": "mana",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 170",
+      "paragraph": 169,
+      "entry_id": "dd0ffb02de89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 208",
+      "paragraph": 207,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 217",
+      "paragraph": 216,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 263",
+      "paragraph": 262,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-003624-705"
+}

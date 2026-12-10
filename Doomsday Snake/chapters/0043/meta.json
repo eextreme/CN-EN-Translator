@@ -1,0 +1,227 @@
+{
+  "title": "195",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "카담",
+      "suggested_en": "Kadam",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 3",
+      "paragraph": 2,
+      "entry_id": "e4cf9bfe8f64",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "카담",
+      "suggested_en": "Kadam",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 4",
+      "paragraph": 3,
+      "entry_id": "e4cf9bfe8f64",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "가면",
+      "suggested_en": "Mask",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 8",
+      "paragraph": 7,
+      "entry_id": "1bc204c821dc",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마나",
+      "suggested_en": "mana",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 9",
+      "paragraph": 8,
+      "entry_id": "dd0ffb02de89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "카담",
+      "suggested_en": "Kadam",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 14",
+      "paragraph": 13,
+      "entry_id": "e4cf9bfe8f64",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 19",
+      "paragraph": 18,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 21",
+      "paragraph": 20,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 26",
+      "paragraph": 25,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 36",
+      "paragraph": 35,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 62",
+      "paragraph": 61,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 72",
+      "paragraph": 71,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 76",
+      "paragraph": 75,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 111",
+      "paragraph": 110,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 130",
+      "paragraph": 129,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "비행",
+      "suggested_en": "Flight",
+      "category": "technique",
+      "reason": "Glossary term not found in paragraph 162",
+      "paragraph": 161,
+      "entry_id": "e240e59b15d5",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "비행",
+      "suggested_en": "Flight",
+      "category": "technique",
+      "reason": "Glossary term not found in paragraph 165",
+      "paragraph": 164,
+      "entry_id": "e240e59b15d5",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 184",
+      "paragraph": 183,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 193",
+      "paragraph": 192,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 193",
+      "paragraph": 192,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 196",
+      "paragraph": 195,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라 여사",
+      "suggested_en": "Madam Gorilla",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 217",
+      "paragraph": 216,
+      "entry_id": "fdad693f7d39",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 224",
+      "paragraph": 223,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-143637-918"
+}

@@ -1,0 +1,247 @@
+{
+  "title": "193",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "uncertain",
+      "zh": "마석",
+      "suggested_en": "mana stone",
+      "category": "item",
+      "reason": "A monster's core stone; needs consistent wording",
+      "paragraph": 204,
+      "entry_id": "",
+      "alternative_en": "maseok"
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 1",
+      "paragraph": 0,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "이명",
+      "suggested_en": "Epithets",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 20",
+      "paragraph": 19,
+      "entry_id": "8df10cebe86a",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "검은 밤",
+      "suggested_en": "the Black Night",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 32",
+      "paragraph": 31,
+      "entry_id": "1f9afebdbfe0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "가면",
+      "suggested_en": "Mask",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 35",
+      "paragraph": 34,
+      "entry_id": "1bc204c821dc",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "검은 토끼",
+      "suggested_en": "The Black Rabbit",
+      "category": "creature",
+      "reason": "Glossary term not found in paragraph 38",
+      "paragraph": 37,
+      "entry_id": "fe40aa52862a",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마나",
+      "suggested_en": "mana",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 38",
+      "paragraph": 37,
+      "entry_id": "dd0ffb02de89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 38",
+      "paragraph": 37,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 87",
+      "paragraph": 86,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 88",
+      "paragraph": 87,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 89",
+      "paragraph": 88,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 100",
+      "paragraph": 99,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 104",
+      "paragraph": 103,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "검은 밤",
+      "suggested_en": "the Black Night",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 125",
+      "paragraph": 124,
+      "entry_id": "1f9afebdbfe0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "취약",
+      "suggested_en": "Vulnerable",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 149",
+      "paragraph": 148,
+      "entry_id": "53c5c6796831",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 157",
+      "paragraph": 156,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 158",
+      "paragraph": 157,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "대장",
+      "suggested_en": "Boss",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 179",
+      "paragraph": 178,
+      "entry_id": "27b53c081ca0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "의수",
+      "suggested_en": "Prosthetic Arms",
+      "category": "technique",
+      "reason": "Glossary term not found in paragraph 182",
+      "paragraph": 181,
+      "entry_id": "ca6fb3f05177",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 186",
+      "paragraph": 185,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "장군",
+      "suggested_en": "general",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 186",
+      "paragraph": 185,
+      "entry_id": "97331610bb98",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 193",
+      "paragraph": 192,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 205",
+      "paragraph": 204,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 243",
+      "paragraph": 242,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-141818-008"
+}

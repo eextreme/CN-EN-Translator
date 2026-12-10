@@ -1,0 +1,327 @@
+{
+  "title": "209",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "네임드 마물",
+      "suggested_en": "named monsters",
+      "category": "creature",
+      "reason": "Glossary term not found in paragraph 21",
+      "paragraph": 20,
+      "entry_id": "9a7e37f2826b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "네임드 마물",
+      "suggested_en": "named monsters",
+      "category": "creature",
+      "reason": "Glossary term not found in paragraph 30",
+      "paragraph": 29,
+      "entry_id": "9a7e37f2826b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "네임드 마물",
+      "suggested_en": "named monsters",
+      "category": "creature",
+      "reason": "Glossary term not found in paragraph 31",
+      "paragraph": 30,
+      "entry_id": "9a7e37f2826b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "선생님",
+      "suggested_en": "Teacher",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 35",
+      "paragraph": 34,
+      "entry_id": "14c3681ebba8",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "상태",
+      "suggested_en": "Status",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 57",
+      "paragraph": 56,
+      "entry_id": "0b95e4a0297f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "상태",
+      "suggested_en": "Status",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 60",
+      "paragraph": 59,
+      "entry_id": "0b95e4a0297f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "상태",
+      "suggested_en": "Status",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 62",
+      "paragraph": 61,
+      "entry_id": "0b95e4a0297f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 168",
+      "paragraph": 167,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 170",
+      "paragraph": 169,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 171",
+      "paragraph": 170,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 173",
+      "paragraph": 172,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 177",
+      "paragraph": 176,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "수도",
+      "suggested_en": "Imperial Capital",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 177",
+      "paragraph": 176,
+      "entry_id": "7d62ff3b0f89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 179",
+      "paragraph": 178,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 180",
+      "paragraph": 179,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 181",
+      "paragraph": 180,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 181",
+      "paragraph": 180,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 182",
+      "paragraph": 181,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 186",
+      "paragraph": 185,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 188",
+      "paragraph": 187,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 190",
+      "paragraph": 189,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 192",
+      "paragraph": 191,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마물",
+      "suggested_en": "monster",
+      "category": "creature",
+      "reason": "Glossary term not found in paragraph 234",
+      "paragraph": 233,
+      "entry_id": "275607cef000",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "네임드 마물",
+      "suggested_en": "named monsters",
+      "category": "creature",
+      "reason": "Glossary term not found in paragraph 238",
+      "paragraph": 237,
+      "entry_id": "9a7e37f2826b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "네임드 마물",
+      "suggested_en": "named monsters",
+      "category": "creature",
+      "reason": "Glossary term not found in paragraph 240",
+      "paragraph": 239,
+      "entry_id": "9a7e37f2826b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아킴스",
+      "suggested_en": "Akims",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 241",
+      "paragraph": 240,
+      "entry_id": "c60d8d0e6fce",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "네임드",
+      "suggested_en": "named monster",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 244",
+      "paragraph": 243,
+      "entry_id": "7ef0cbcdcfea",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "네임드",
+      "suggested_en": "named monster",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 245",
+      "paragraph": 244,
+      "entry_id": "7ef0cbcdcfea",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "네임드 마물",
+      "suggested_en": "named monsters",
+      "category": "creature",
+      "reason": "Glossary term not found in paragraph 246",
+      "paragraph": 245,
+      "entry_id": "9a7e37f2826b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "부활",
+      "suggested_en": "Resurrection",
+      "category": "technique",
+      "reason": "Glossary term not found in paragraph 253",
+      "paragraph": 252,
+      "entry_id": "11d106ffbfef",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "부활",
+      "suggested_en": "Resurrection",
+      "category": "technique",
+      "reason": "Glossary term not found in paragraph 255",
+      "paragraph": 254,
+      "entry_id": "11d106ffbfef",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 255",
+      "paragraph": 254,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-170001-223"
+}

@@ -1,0 +1,167 @@
+{
+  "title": "197",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 34",
+      "paragraph": 33,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 90",
+      "paragraph": 89,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 100",
+      "paragraph": 99,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 108",
+      "paragraph": 107,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "수도",
+      "suggested_en": "Imperial Capital",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 116",
+      "paragraph": 115,
+      "entry_id": "7d62ff3b0f89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "하얀 이빨",
+      "suggested_en": "the White Fang",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 122",
+      "paragraph": 121,
+      "entry_id": "ead65a59ff8a",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 167",
+      "paragraph": 166,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "대장",
+      "suggested_en": "Boss",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 177",
+      "paragraph": 176,
+      "entry_id": "27b53c081ca0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "점박이",
+      "suggested_en": "Spotty",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 197",
+      "paragraph": 196,
+      "entry_id": "f25e3e6d6af5",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 197",
+      "paragraph": 196,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 223",
+      "paragraph": 222,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "필리 아덴 솔리온",
+      "suggested_en": "Phili",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 230",
+      "paragraph": 229,
+      "entry_id": "a449859be8e0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 231",
+      "paragraph": 230,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "등위",
+      "suggested_en": "Rank (5th Rank mage)",
+      "category": "cultivation",
+      "reason": "Glossary term not found in paragraph 231",
+      "paragraph": 230,
+      "entry_id": "a793d4deefa4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "가면",
+      "suggested_en": "Mask",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 253",
+      "paragraph": 252,
+      "entry_id": "1bc204c821dc",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "필리 아덴 솔리온",
+      "suggested_en": "Phili",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 254",
+      "paragraph": 253,
+      "entry_id": "a449859be8e0",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-145541-673"
+}

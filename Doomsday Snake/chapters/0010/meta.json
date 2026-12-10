@@ -1,0 +1,117 @@
+{
+  "title": "163",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 1",
+      "paragraph": 0,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 5",
+      "paragraph": 4,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 9",
+      "paragraph": 8,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마물",
+      "suggested_en": "monster",
+      "category": "creature",
+      "reason": "Glossary term not found in paragraph 15",
+      "paragraph": 14,
+      "entry_id": "275607cef000",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 23",
+      "paragraph": 22,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "아마엔 리들",
+      "suggested_en": "Amaen Riddle",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 179",
+      "paragraph": 178,
+      "entry_id": "8bf12697470e",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "레온 아르데네 솔리안",
+      "suggested_en": "Leon Ardene Solian",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 192",
+      "paragraph": 191,
+      "entry_id": "3e750d4d69f6",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "칼 레이만",
+      "suggested_en": "Carl Rayman",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 207",
+      "paragraph": 206,
+      "entry_id": "4357162e5ee0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 227",
+      "paragraph": 226,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "솔리온 왕국",
+      "suggested_en": "Kingdom of Solion",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 278",
+      "paragraph": 277,
+      "entry_id": "b2ab9038597a",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마나",
+      "suggested_en": "mana",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 288",
+      "paragraph": 287,
+      "entry_id": "dd0ffb02de89",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261208-113556-345"
+}

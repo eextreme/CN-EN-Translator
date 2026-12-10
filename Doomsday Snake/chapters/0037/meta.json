@@ -1,0 +1,257 @@
+{
+  "title": "189",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "상태",
+      "suggested_en": "Status",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 31",
+      "paragraph": 30,
+      "entry_id": "0b95e4a0297f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 55",
+      "paragraph": 54,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 67",
+      "paragraph": 66,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마나",
+      "suggested_en": "mana",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 73",
+      "paragraph": 72,
+      "entry_id": "dd0ffb02de89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 79",
+      "paragraph": 78,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 82",
+      "paragraph": 81,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "수도",
+      "suggested_en": "Imperial Capital",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 127",
+      "paragraph": 126,
+      "entry_id": "7d62ff3b0f89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "연기",
+      "suggested_en": "Acting",
+      "category": "technique",
+      "reason": "Glossary term not found in paragraph 129",
+      "paragraph": 128,
+      "entry_id": "894f52b05135",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 129",
+      "paragraph": 128,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "카담",
+      "suggested_en": "Kadam",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 137",
+      "paragraph": 136,
+      "entry_id": "e4cf9bfe8f64",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "데이지",
+      "suggested_en": "Daisy",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 147",
+      "paragraph": 146,
+      "entry_id": "eb9c32732247",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "동물원",
+      "suggested_en": "the Zoo",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 150",
+      "paragraph": 149,
+      "entry_id": "00f8b8d9dae9",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 152",
+      "paragraph": 151,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "철사자 기사단",
+      "suggested_en": "Iron Lion Knights",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 156",
+      "paragraph": 155,
+      "entry_id": "e8b1a2d21089",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "철사자 기사단",
+      "suggested_en": "Iron Lion Knights",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 159",
+      "paragraph": 158,
+      "entry_id": "e8b1a2d21089",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 165",
+      "paragraph": 164,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "데이지",
+      "suggested_en": "Daisy",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 182",
+      "paragraph": 181,
+      "entry_id": "eb9c32732247",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "네임드 마물",
+      "suggested_en": "named monsters",
+      "category": "creature",
+      "reason": "Glossary term not found in paragraph 197",
+      "paragraph": 196,
+      "entry_id": "9a7e37f2826b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 197",
+      "paragraph": 196,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마나",
+      "suggested_en": "mana",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 199",
+      "paragraph": 198,
+      "entry_id": "dd0ffb02de89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마물",
+      "suggested_en": "monster",
+      "category": "creature",
+      "reason": "Glossary term not found in paragraph 215",
+      "paragraph": 214,
+      "entry_id": "275607cef000",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "다나",
+      "suggested_en": "Dana",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 224",
+      "paragraph": 223,
+      "entry_id": "07d273e5f685",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "오베른 그리모아르",
+      "suggested_en": "Obern",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 235",
+      "paragraph": 234,
+      "entry_id": "490b431bca77",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 240",
+      "paragraph": 239,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "동물원",
+      "suggested_en": "the Zoo",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 256",
+      "paragraph": 255,
+      "entry_id": "00f8b8d9dae9",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-133626-441"
+}

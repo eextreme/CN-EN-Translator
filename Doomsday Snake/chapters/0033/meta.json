@@ -1,0 +1,137 @@
+{
+  "title": "185",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "uncertain",
+      "zh": "동물원",
+      "suggested_en": "zoo",
+      "category": "place",
+      "reason": "the 'certain place' Dana recommended appears to be a zoo; may be a specific Imperial institution",
+      "paragraph": 232,
+      "entry_id": "",
+      "alternative_en": "menagerie"
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 16",
+      "paragraph": 15,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "칼 레이만",
+      "suggested_en": "Carl Rayman",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 36",
+      "paragraph": 35,
+      "entry_id": "4357162e5ee0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "후작",
+      "suggested_en": "Marquis",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 59",
+      "paragraph": 58,
+      "entry_id": "7d6a50adb7ee",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "감찰관",
+      "suggested_en": "imperial inspector",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 102",
+      "paragraph": 101,
+      "entry_id": "4af4e14631f5",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 130",
+      "paragraph": 129,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "솔리온 왕국",
+      "suggested_en": "Kingdom of Solion",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 131",
+      "paragraph": 130,
+      "entry_id": "b2ab9038597a",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "자인",
+      "suggested_en": "Zain",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 152",
+      "paragraph": 151,
+      "entry_id": "7c4edcd1672f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 174",
+      "paragraph": 173,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 191",
+      "paragraph": 190,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 196",
+      "paragraph": 195,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 220",
+      "paragraph": 219,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "솔리온 왕국",
+      "suggested_en": "Kingdom of Solion",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 231",
+      "paragraph": 230,
+      "entry_id": "b2ab9038597a",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-125353-871"
+}

@@ -1,0 +1,157 @@
+{
+  "title": "181",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "전기",
+      "suggested_en": "war banner",
+      "category": "item",
+      "reason": "Glossary term not found in paragraph 12",
+      "paragraph": 11,
+      "entry_id": "86ca5cae24f4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "전기",
+      "suggested_en": "war banner",
+      "category": "item",
+      "reason": "Glossary term not found in paragraph 15",
+      "paragraph": 14,
+      "entry_id": "86ca5cae24f4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "맹독",
+      "suggested_en": "Deadly Poison",
+      "category": "technique",
+      "reason": "Glossary term not found in paragraph 55",
+      "paragraph": 54,
+      "entry_id": "a77a7b8d3dd0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 62",
+      "paragraph": 61,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마나",
+      "suggested_en": "mana",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 104",
+      "paragraph": 103,
+      "entry_id": "dd0ffb02de89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "전기",
+      "suggested_en": "war banner",
+      "category": "item",
+      "reason": "Glossary term not found in paragraph 123",
+      "paragraph": 122,
+      "entry_id": "86ca5cae24f4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "중독",
+      "suggested_en": "Poisoned",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 126",
+      "paragraph": 125,
+      "entry_id": "7bdc2e03bf45",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "중독",
+      "suggested_en": "Poisoned",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 131",
+      "paragraph": 130,
+      "entry_id": "7bdc2e03bf45",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 134",
+      "paragraph": 133,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "맹독",
+      "suggested_en": "Deadly Poison",
+      "category": "technique",
+      "reason": "Glossary term not found in paragraph 138",
+      "paragraph": 137,
+      "entry_id": "a77a7b8d3dd0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "상태",
+      "suggested_en": "Status",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 139",
+      "paragraph": 138,
+      "entry_id": "0b95e4a0297f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "상태",
+      "suggested_en": "Status",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 220",
+      "paragraph": 219,
+      "entry_id": "0b95e4a0297f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "전기",
+      "suggested_en": "war banner",
+      "category": "item",
+      "reason": "Glossary term not found in paragraph 256",
+      "paragraph": 255,
+      "entry_id": "86ca5cae24f4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "전기",
+      "suggested_en": "war banner",
+      "category": "item",
+      "reason": "Glossary term not found in paragraph 263",
+      "paragraph": 262,
+      "entry_id": "86ca5cae24f4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 283",
+      "paragraph": 282,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-113102-522"
+}

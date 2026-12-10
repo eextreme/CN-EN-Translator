@@ -1,0 +1,247 @@
+{
+  "title": "210",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "형",
+      "suggested_en": "hyung",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 1",
+      "paragraph": 0,
+      "entry_id": "3b31e04ff074",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "카담",
+      "suggested_en": "Kadam",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 12",
+      "paragraph": 11,
+      "entry_id": "e4cf9bfe8f64",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 14",
+      "paragraph": 13,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "우르",
+      "suggested_en": "Ur",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 33",
+      "paragraph": 32,
+      "entry_id": "0b3e171758d3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "풀",
+      "suggested_en": "Pul",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 66",
+      "paragraph": 65,
+      "entry_id": "32dead21682f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "동물원",
+      "suggested_en": "the Zoo",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 71",
+      "paragraph": 70,
+      "entry_id": "00f8b8d9dae9",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 77",
+      "paragraph": 76,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "동물원",
+      "suggested_en": "the Zoo",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 78",
+      "paragraph": 77,
+      "entry_id": "00f8b8d9dae9",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "네임드 마물",
+      "suggested_en": "named monsters",
+      "category": "creature",
+      "reason": "Glossary term not found in paragraph 84",
+      "paragraph": 83,
+      "entry_id": "9a7e37f2826b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "형",
+      "suggested_en": "hyung",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 102",
+      "paragraph": 101,
+      "entry_id": "3b31e04ff074",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "가면",
+      "suggested_en": "Mask",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 107",
+      "paragraph": 106,
+      "entry_id": "1bc204c821dc",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "두근",
+      "suggested_en": "Ba-dump",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 121",
+      "paragraph": 120,
+      "entry_id": "59e5357f2651",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "동물원",
+      "suggested_en": "the Zoo",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 139",
+      "paragraph": 138,
+      "entry_id": "00f8b8d9dae9",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "두근",
+      "suggested_en": "Ba-dump",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 169",
+      "paragraph": 168,
+      "entry_id": "59e5357f2651",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 186",
+      "paragraph": 185,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 187",
+      "paragraph": 186,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 193",
+      "paragraph": 192,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "솔리온 왕국",
+      "suggested_en": "Kingdom of Solion",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 208",
+      "paragraph": 207,
+      "entry_id": "b2ab9038597a",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 215",
+      "paragraph": 214,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 224",
+      "paragraph": 223,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 233",
+      "paragraph": 232,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "수도",
+      "suggested_en": "Imperial Capital",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 289",
+      "paragraph": 288,
+      "entry_id": "7d62ff3b0f89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "방울이",
+      "suggested_en": "Rattles",
+      "category": "creature",
+      "reason": "Glossary term not found in paragraph 300",
+      "paragraph": 299,
+      "entry_id": "fde4be5b1745",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "형",
+      "suggested_en": "hyung",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 301",
+      "paragraph": 300,
+      "entry_id": "3b31e04ff074",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-174820-262"
+}

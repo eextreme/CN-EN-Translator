@@ -1,0 +1,197 @@
+{
+  "title": "194",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 59",
+      "paragraph": 58,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 63",
+      "paragraph": 62,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 80",
+      "paragraph": 79,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 171",
+      "paragraph": 170,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "간부",
+      "suggested_en": "officers",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 190",
+      "paragraph": 189,
+      "entry_id": "fa95875288e8",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "간부",
+      "suggested_en": "officers",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 196",
+      "paragraph": 195,
+      "entry_id": "fa95875288e8",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "검은 밤",
+      "suggested_en": "the Black Night",
+      "category": "organization",
+      "reason": "Glossary term not found in paragraph 197",
+      "paragraph": 196,
+      "entry_id": "1f9afebdbfe0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 208",
+      "paragraph": 207,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "마물",
+      "suggested_en": "monster",
+      "category": "creature",
+      "reason": "Glossary term not found in paragraph 217",
+      "paragraph": 216,
+      "entry_id": "275607cef000",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "자인",
+      "suggested_en": "Zain",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 222",
+      "paragraph": 221,
+      "entry_id": "7c4edcd1672f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 226",
+      "paragraph": 225,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 228",
+      "paragraph": 227,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 232",
+      "paragraph": 231,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "장군",
+      "suggested_en": "general",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 233",
+      "paragraph": 232,
+      "entry_id": "97331610bb98",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "간부",
+      "suggested_en": "officers",
+      "category": "title",
+      "reason": "Glossary term not found in paragraph 237",
+      "paragraph": 236,
+      "entry_id": "fa95875288e8",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 239",
+      "paragraph": 238,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 248",
+      "paragraph": 247,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 252",
+      "paragraph": 251,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 252",
+      "paragraph": 251,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-142844-668"
+}

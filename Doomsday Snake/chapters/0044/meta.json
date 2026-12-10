@@ -1,0 +1,237 @@
+{
+  "title": "196",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "uncertain",
+      "zh": "대갈이",
+      "suggested_en": "Bighead",
+      "category": "character",
+      "reason": "New nickname for one of Giant Centipede Mom's babies; rendered by meaning to match glossary 'Nodder'",
+      "paragraph": 107,
+      "entry_id": "",
+      "alternative_en": "Daegal-i"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "왕눈이",
+      "suggested_en": "Bigeye",
+      "category": "character",
+      "reason": "New nickname for one of Giant Centipede Mom's babies; rendered by meaning to match glossary 'Nodder'",
+      "paragraph": 107,
+      "entry_id": "",
+      "alternative_en": "Wangnun-i"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "대왕지네맘",
+      "suggested_en": "Giant Centipede Mom",
+      "category": "creature",
+      "reason": "Variant of glossary term 지네맘 (Centipede Mom) with a 'giant/king' prefix",
+      "paragraph": 108,
+      "entry_id": "",
+      "alternative_en": "Great King Centipede Mom"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "왕이 오리라",
+      "suggested_en": "The King Shall Come",
+      "category": "other",
+      "reason": "Chapter title",
+      "paragraph": 0,
+      "entry_id": "",
+      "alternative_en": "The King Will Come"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "화이트 클로 주머니쥐",
+      "suggested_en": "White Claw Pouch Rat",
+      "category": "creature",
+      "reason": "New monster species from a status readout, lv31, male",
+      "paragraph": 207,
+      "entry_id": "",
+      "alternative_en": "Hwaiteu Keullo Pouch Rat"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "영감",
+      "suggested_en": "Old man",
+      "category": "title",
+      "reason": "The narrator's nickname for Pelerian, stretched out as a whine ('Old maaan')",
+      "paragraph": 165,
+      "entry_id": "",
+      "alternative_en": "Gramps"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "쿠로로로로로로",
+      "suggested_en": "Kurorororororo",
+      "category": "other",
+      "reason": "Laota's rallying cry that means 'Get him'. It's referenced again later, so it should be spelled the same way.",
+      "paragraph": 195,
+      "entry_id": "",
+      "alternative_en": "Kurorororo"
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 5",
+      "paragraph": 4,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 7",
+      "paragraph": 6,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 8",
+      "paragraph": 7,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 13",
+      "paragraph": 12,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "두근",
+      "suggested_en": "Ba-dump",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 26",
+      "paragraph": 25,
+      "entry_id": "59e5357f2651",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 30",
+      "paragraph": 29,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라 여사",
+      "suggested_en": "Madam Gorilla",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 43",
+      "paragraph": 42,
+      "entry_id": "fdad693f7d39",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 48",
+      "paragraph": 47,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "릴라",
+      "suggested_en": "Lila",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 64",
+      "paragraph": 63,
+      "entry_id": "3c24ae22ab7b",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 73",
+      "paragraph": 72,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 108",
+      "paragraph": 107,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "방울이",
+      "suggested_en": "Rattles",
+      "category": "creature",
+      "reason": "Glossary term not found in paragraph 112",
+      "paragraph": 111,
+      "entry_id": "fde4be5b1745",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "비행",
+      "suggested_en": "Flight",
+      "category": "technique",
+      "reason": "Glossary term not found in paragraph 142",
+      "paragraph": 141,
+      "entry_id": "e240e59b15d5",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "전기",
+      "suggested_en": "war banner",
+      "category": "item",
+      "reason": "Glossary term not found in paragraph 162",
+      "paragraph": 161,
+      "entry_id": "86ca5cae24f4",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "광선",
+      "suggested_en": "Beam",
+      "category": "technique",
+      "reason": "Glossary term not found in paragraph 189",
+      "paragraph": 188,
+      "entry_id": "2a4e892738fc",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "자인",
+      "suggested_en": "Zain",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 207",
+      "paragraph": 206,
+      "entry_id": "7c4edcd1672f",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-144605-690"
+}

@@ -1,0 +1,237 @@
+{
+  "title": "",
+  "source": "ai",
+  "warnings": [
+    {
+      "kind": "uncertain",
+      "zh": "빈객당",
+      "suggested_en": "Guest Hall",
+      "category": "place",
+      "reason": "New place: imperial lodging for low-ranking officials and important guests",
+      "paragraph": 6,
+      "entry_id": "",
+      "alternative_en": "Bingaek Hall"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "왕립 은행",
+      "suggested_en": "Royal Bank",
+      "category": "organization",
+      "reason": "New organization: the Kingdom's bank where Pelerian's cube was kept",
+      "paragraph": 124,
+      "entry_id": "",
+      "alternative_en": "Wangrip Bank"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "펜드래건 아라딘",
+      "suggested_en": "Pendragon Aradin",
+      "category": "character",
+      "reason": "New name: Pelerian's (male) alias in the Empire. Source writes it once as 팬드래건 (para 174), which looks like a typo, so both spellings were rendered as Pendragon.",
+      "paragraph": 169,
+      "entry_id": "",
+      "alternative_en": "Pendeuraegeon Aradin"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "젠킨스",
+      "suggested_en": "Jenkins",
+      "category": "character",
+      "reason": "Pelerian's (male) alias in the Kingdom. Rendered as the English name.",
+      "paragraph": 174,
+      "entry_id": "",
+      "alternative_en": "Jenkinseu"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "장 군",
+      "suggested_en": "Mr. Jang",
+      "category": "character",
+      "reason": "New minor male character, a VIP lounge employee. 군 here is a form of address, not 'general'.",
+      "paragraph": 202,
+      "entry_id": "",
+      "alternative_en": "Jang-gun"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "사이버리아 피시방",
+      "suggested_en": "Cyberia PC bang",
+      "category": "place",
+      "reason": "Internet café from the narrator's past life.",
+      "paragraph": 152,
+      "entry_id": "",
+      "alternative_en": "Cyberia internet café"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "호패",
+      "suggested_en": "ID tag",
+      "category": "item",
+      "reason": "A traditional identity tag, used in this world as an ID document.",
+      "paragraph": 178,
+      "entry_id": "",
+      "alternative_en": "hopae"
+    },
+    {
+      "kind": "uncertain",
+      "zh": "빈 찬합",
+      "suggested_en": "empty food box",
+      "category": "other",
+      "reason": "This alludes to Cao Cao sending Xun Yu an empty food box, which drove him to suicide. English readers may not catch the reference.",
+      "paragraph": 275,
+      "entry_id": "",
+      "alternative_en": "empty lunchbox"
+    },
+    {
+      "kind": "missing",
+      "zh": "사형",
+      "suggested_en": "Make way!",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 16",
+      "paragraph": 15,
+      "entry_id": "efe891a78adc",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 20",
+      "paragraph": 19,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 22",
+      "paragraph": 21,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "칼 레이만",
+      "suggested_en": "Carl Rayman",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 40",
+      "paragraph": 39,
+      "entry_id": "4357162e5ee0",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "스킬",
+      "suggested_en": "Skills",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 64",
+      "paragraph": 63,
+      "entry_id": "d8c5db01439c",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "풀",
+      "suggested_en": "Pul",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 108",
+      "paragraph": 107,
+      "entry_id": "32dead21682f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "풀",
+      "suggested_en": "Pul",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 133",
+      "paragraph": 132,
+      "entry_id": "32dead21682f",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "수도",
+      "suggested_en": "Imperial Capital",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 148",
+      "paragraph": 147,
+      "entry_id": "7d62ff3b0f89",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "이실",
+      "suggested_en": "Isil",
+      "category": "character",
+      "reason": "Glossary term not found in paragraph 164",
+      "paragraph": 163,
+      "entry_id": "dac7a4645d52",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 203",
+      "paragraph": 202,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 205",
+      "paragraph": 204,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "갈",
+      "suggested_en": "Katsu",
+      "category": "other",
+      "reason": "Glossary term not found in paragraph 231",
+      "paragraph": 230,
+      "entry_id": "f840141171a2",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "솔리온 왕국",
+      "suggested_en": "Kingdom of Solion",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 241",
+      "paragraph": 240,
+      "entry_id": "b2ab9038597a",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "솔리온 왕국",
+      "suggested_en": "Kingdom of Solion",
+      "category": "place",
+      "reason": "Glossary term not found in paragraph 245",
+      "paragraph": 244,
+      "entry_id": "b2ab9038597a",
+      "alternative_en": ""
+    },
+    {
+      "kind": "missing",
+      "zh": "운",
+      "suggested_en": "Luck",
+      "category": "concept",
+      "reason": "Glossary term not found in paragraph 259",
+      "paragraph": 258,
+      "entry_id": "acb3911628e3",
+      "alternative_en": ""
+    }
+  ],
+  "updated": "20261209-175107-391"
+}
